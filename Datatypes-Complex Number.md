@@ -13,19 +13,27 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 a = int(input("Enter the real part: "))
+
 b = int(input("Enter the imaginary part: "))
+
 
 x = complex(a, b)
 
 print("Complex number:", x)
+
 print("Real part:", x.real)
+
 print("Imaginary part:", x.imag)
 
 ## Output
 Enter the real part: 4
+
 Enter the imaginary part: 5
+
 Complex number: (4+5j)
+
 Real part: 4.0
+
 Imaginary part: 5.0
 
 ## Result
